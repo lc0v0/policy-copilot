@@ -1,0 +1,31 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+deploy/.env
+deploy/milvus/user.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# IDE and logs
+.idea/
+.vscode/
+*.log
+
+# Local RAG source documents
+backend/data/raw/
+
+# OS
+.DS_Store
+Thumbs.db
